@@ -1,5 +1,6 @@
 {
     "name": "B3313 Micro / Eveycopy Is Personalised Micro",
+    "version": "1.0.0",
     "description": "",
     "dependencies": {
         "core": "*",
